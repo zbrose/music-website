@@ -1,5 +1,16 @@
 export const albumData = [
   {
+    id: 18,
+    src: "/images/albumArt/wecouldbeforever.avif",
+    alt: "we could be forever cover",
+    artist: "Zach Brose",
+    album: "We Could Be Forever (EP)",
+    year: 2026,
+    link: "https://zachbrose.bandcamp.com/album/we-could-be-forever",
+    role: "songwriter, producer, mixer, all instruments",
+    blog: "",
+  },
+  {
     id: 17,
     src: "/images/albumArt/jmn-hideaway.jpg",
     alt: "Hideaway cover",
